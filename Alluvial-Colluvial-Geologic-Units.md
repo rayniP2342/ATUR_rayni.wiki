@@ -1,4 +1,4 @@
-***Alluvial Sediments***
+***Description***
 
 This dataset represents alluvium and other unconsolidated geologic units in Arizona. Alluvial sediments and basins allow for rapid infiltration of water from the surface to groundwater. Identifying areas of unconsolidated sediments can be useful for identifying areas for enhanced recharge. 
 
