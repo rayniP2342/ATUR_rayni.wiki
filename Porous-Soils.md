@@ -10,7 +10,7 @@ Boiko, O., Kagone, S., & Senay, G. (2021). Soil properties dataset in the United
 
 The porosity raster was reclassified into 7 grouped classes. Porosity values between 200-299 mm/m were reclassified to 200, values between 300-399 mm/m were reclassified as 300, and so forth up to 900. The reclassified raster was then converted to a shapefile. Polygons with porosity values greater than or equal to 500 were selected and exported to a new shapefile. 
 
-**Spatial Reference **
+**Spatial Reference**
 
 Scale: Original raster files had spatial resolution of 90 m 
 
